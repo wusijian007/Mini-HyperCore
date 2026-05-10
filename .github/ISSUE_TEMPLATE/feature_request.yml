@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest a learning-focused feature.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Learning problem
+      description: What should this help people learn?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Core state machine
+        - API or WebSocket
+        - Frontend
+        - Documentation
+        - Benchmark
+        - Toy consensus
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Boundaries
+      options:
+        - label: This does not require real funds or production deployment.
+          required: true
+        - label: This does not claim production-grade BFT or exchange safety.
+          required: true

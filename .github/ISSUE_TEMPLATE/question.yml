@@ -1,0 +1,19 @@
+name: Question
+description: Ask a question about the project.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to understand?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Link docs, files, commands, or examples you are looking at.
+    validations:
+      required: false

@@ -1,0 +1,12 @@
+{
+  "name": "@mini-hypercore/node",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@fastify/websocket": "^11.2.0",
+    "@mini-hypercore/core": "0.1.0",
+    "fastify": "^5.8.5"
+  }
+}

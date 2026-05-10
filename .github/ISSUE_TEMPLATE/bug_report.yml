@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible bug in Mini HyperCore.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not include exploitable security details here. Use the security policy for sensitive reports.
+  - type: input
+    id: version
+    attributes:
+      label: Project version or commit
+      placeholder: v0.1.0-alpha or commit hash
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js and npm versions
+      placeholder: Node 24.13.0, npm 11.6.2
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or workflow
+      description: Which command, API call, UI action, or script did you run?
+      placeholder: npm run dev:node, POST /tx, npm test
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      placeholder: Step 1, step 2, step 3
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Core state machine
+        - Order book or matching
+        - Margin or liquidation
+        - Replay or stateRoot
+        - API or WebSocket
+        - Frontend
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: sensitive
+    attributes:
+      label: Sensitive area
+      options:
+        - label: This relates to funds, safety, consensus, stateRoot, replay, or security.
+          required: false
